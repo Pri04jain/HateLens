@@ -1,0 +1,23 @@
+# API Keys — never commit these
+backend/.env
+backend/txt.env
+
+# Python
+backend/venv/
+backend/__pycache__/
+backend/*.pyc
+backend/*.pyo
+backend/*.log
+backend/server.log
+
+# macOS
+.DS_Store
+**/.DS_Store
+
+# HuggingFace model cache (too large for git)
+~/.cache/huggingface/
+
+# Python build artifacts
+*.egg-info/
+dist/
+build/

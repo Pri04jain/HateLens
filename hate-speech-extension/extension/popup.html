@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HateLens</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      width: 300px;
+      background: #0f0f0f;
+      color: #e0e0e0;
+      padding: 16px;
+    }
+
+    h1 {
+      font-size: 16px;
+      font-weight: 700;
+      color: #ffffff;
+      margin-bottom: 4px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .subtitle {
+      font-size: 11px;
+      color: #888;
+      margin-bottom: 16px;
+    }
+
+    #scan-btn {
+      width: 100%;
+      padding: 10px;
+      background: #2563eb;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+
+    #scan-btn:hover { background: #1d4ed8; }
+    #scan-btn:disabled { background: #374151; color: #6b7280; cursor: not-allowed; }
+
+    #status {
+      font-size: 12px;
+      color: #9ca3af;
+      margin-top: 10px;
+      text-align: center;
+      min-height: 18px;
+    }
+
+    .summary {
+      margin-top: 16px;
+      display: none;
+    }
+
+    .summary-title {
+      font-size: 12px;
+      color: #9ca3af;
+      margin-bottom: 8px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .category {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 7px 10px;
+      border-radius: 6px;
+      margin-bottom: 5px;
+      font-size: 13px;
+    }
+
+    .category-label { display: flex; align-items: center; gap: 8px; }
+    .dot { width: 10px; height: 10px; border-radius: 50%; flex-shrink: 0; }
+
+    .hate_speech  { background: #2d1b1b; }
+    .hate_speech .dot  { background: #ef4444; }
+    .abusive      { background: #2d1f1b; }
+    .abusive .dot      { background: #f97316; }
+    .threatening  { background: #2d2b1b; }
+    .threatening .dot  { background: #eab308; }
+    .sarcastic_hate { background: #231b2d; }
+    .sarcastic_hate .dot { background: #a855f7; }
+    .neutral      { background: #1b2d1e; }
+    .neutral .dot      { background: #22c55e; }
+
+    .count {
+      font-weight: 700;
+      font-size: 15px;
+    }
+
+    .total-line {
+      font-size: 12px;
+      color: #6b7280;
+      text-align: right;
+      margin-top: 10px;
+    }
+
+    #clear-btn {
+      width: 100%;
+      padding: 7px;
+      background: transparent;
+      color: #6b7280;
+      border: 1px solid #374151;
+      border-radius: 6px;
+      font-size: 12px;
+      cursor: pointer;
+      margin-top: 10px;
+      transition: color 0.2s;
+    }
+    #clear-btn:hover { color: #d1d5db; }
+
+    .error-msg {
+      font-size: 12px;
+      color: #f87171;
+      margin-top: 10px;
+      text-align: center;
+    }
+
+    .degraded-notice {
+      font-size: 11px;
+      color: #d97706;
+      background: #2d2008;
+      border: 1px solid #78350f;
+      border-radius: 6px;
+      padding: 7px 10px;
+      margin-top: 10px;
+      display: none;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>🔍 HateLens</h1>
+  <div class="subtitle">Multilingual hate speech detector</div>
+
+  <button id="scan-btn">Scan This Page</button>
+  <div id="status"></div>
+  <div id="error-msg" class="error-msg"></div>
+  <div id="degraded-notice" class="degraded-notice">
+    ⚠ AI classifier unavailable (rate limit reached). Results are from keyword rules and a slur vocabulary only — accuracy is lower than normal.
+  </div>
+
+  <div class="summary" id="summary">
+    <div class="summary-title">Results</div>
+
+    <div class="category hate_speech">
+      <div class="category-label"><div class="dot"></div> Hate Speech</div>
+      <div class="count" id="count-hate_speech">0</div>
+    </div>
+
+    <div class="category abusive">
+      <div class="category-label"><div class="dot"></div> Abusive</div>
+      <div class="count" id="count-abusive">0</div>
+    </div>
+
+    <div class="category threatening">
+      <div class="category-label"><div class="dot"></div> Threatening</div>
+      <div class="count" id="count-threatening">0</div>
+    </div>
+
+    <div class="category sarcastic_hate">
+      <div class="category-label"><div class="dot"></div> Sarcastic Hate</div>
+      <div class="count" id="count-sarcastic_hate">0</div>
+    </div>
+
+    <div class="category neutral">
+      <div class="category-label"><div class="dot"></div> Neutral</div>
+      <div class="count" id="count-neutral">0</div>
+    </div>
+
+    <div class="total-line" id="total-line"></div>
+    <button id="clear-btn">Clear Highlights</button>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

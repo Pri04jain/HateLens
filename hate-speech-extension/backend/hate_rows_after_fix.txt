@@ -1,0 +1,80 @@
+W1217 18:41:44.929000 66837 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+[classifier] Loading toxic-bert model...
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]Loading weights: 100%|██████████| 201/201 [00:00<00:00, 20182.78it/s]
+[classifier] Model loaded.
+1/70 abusive        | Typically hateful, anti-Christian, mentally ill and ugl
+2/70 abusive        | @Huntermoore happy cuz I woke up white and not a nigger
+3/70 neutral        | #milesthompson #goauche #wetback #ca http://t.co/g3Ze8b
+4/70 abusive        | @michaeldbirch What else do you expect from that nigger
+5/70 abusive        | @heyyayled do i have to repeat myself u white trash
+6/70 abusive        | @brrrrangadang this nigga &#128529;&#128529;.. know dam
+7/70 abusive        | @Lovelesslovely @Kwitchabichen25 hey aklve! Im taking o
+8/70 abusive        | @GrizzboAdams @wyattnuckels haha ight nig calm yoself
+9/70 abusive        | faggot http://t.co/tkPokv3ncd
+10/70 abusive        | RT @Tiqqz: @ShinSnipes i woke up with a sore throat, im
+11/70 abusive        | @DestroTheNoble @nekolin purple &amp; pink....for the f
+12/70 abusive        | RT @twerkn4boba: " fuck you say bitch? I will kill you 
+13/70 abusive        | Just watched the scene in zero dark thirty where they p
+14/70 abusive        | &#8220;@GlitteredInPink: @West305 you like 5'8, you nee
+15/70 abusive        | &#8220;@Crowdifornia: We agree... do you? http://t.co/4
+16/70 abusive        | @Fardousaa becuz no man should celebrate his bday at a 
+17/70 neutral        | @bad_boy_six @ksteven37 
+Here ya go wetback, eat this..
+18/70 abusive        | @drboycewatkins1 Coons and monkeys like you disgust me,
+19/70 abusive        | RT @ItsSonGoku: When niggas ask me "Where the hoes at?"
+20/70 neutral        | Senator @tedcruz is an anchor baby! Go back from where 
+21/70 abusive        | &#128514;&#128514; fucc nicca yu pose to be pullin up
+22/70 abusive        | RT @amour_tajiana: Only fuck niggas would wanna continu
+23/70 abusive        | @YourDudeFerg gay fags
+24/70 abusive        | What's worse than #Ebola ? The F-ing retards trying to 
+25/70 abusive        | Jason admitted you're a stuck up bitch lol, which you a
+26/70 abusive        | @bellaangeletti ur a fag
+27/70 abusive        | No one goes into psychiatry to help people. Those peopl
+28/70 abusive        | RT @taylor_TM: @PacmanJonez @PhilWOTG you the whitest p
+29/70 abusive        | @miranda_mills okay, let's fight you ginger faggot
+30/70 abusive        | "Hey go look at that video of the man that found the ki
+31/70 abusive        | @Po0pdogg back up faggot
+32/70 abusive        | you're such a retard i hope you get type 2 diabetes and
+33/70 abusive        | Kanye west is a faggot
+34/70 abusive        | Dani Alves pulled off that hairstyle. Neymar just looks
+35/70 abusive        | @Ole_Boy @m10eezy yes I'm white washed because I don't 
+36/70 abusive        | @aravosis May I jump in u ball-less dick-wad? As a cons
+37/70 abusive        | Curse AVI for Coke because he's a fag and hasn't put it
+38/70 abusive        | @EvanBecker513 @_TriggaPlease_ @MorbidMermaid @zooyorki
+39/70 abusive        | Hood niggas and bitches love emojis lmfao
+40/70 neutral        | @FreeAJay you understand you look like a real life dyke
+41/70 abusive        | Fuck her pussy fuck her mouth fuck her ass cause she na
+42/70 abusive        | Dyke bitches kill me thinkin they really got hoes lol
+43/70 abusive        | Shut up faggot
+44/70 abusive        | @kmdk83 @BeautifulMined
+I hopes dis ain't cause he colo
+45/70 neutral        | &#8220;@ttevy_8: i want affection 24/7 but i also want 
+46/70 abusive        | Oregon losing IN OREGON ahhhahahaha faggots
+47/70 abusive        | RT @SalomaeSadiqa: It's because you can't bend me, you 
+48/70 abusive        | @JaiBrooks1 ur brother looks so queer and ugly
+49/70 abusive        | Hitler didn't finish it. Can u. If a nigger ur Jew conf
+50/70 abusive        | @Chris_Anzueto @Josh_Mackey15 you call someone a faggot
+51/70 abusive        | RT @Woody_AFC: @MANIAC3X @_WhitePonyJr_ lmaoooo what a 
+52/70 abusive        | @shefeelsD_Payne hell naw he ain't he the star of that 
+53/70 abusive        | These hoes be lying to all of us nigga I got news for t
+54/70 abusive        | Subtweet me one more time, you dirty chink whore
+55/70 abusive        | Fuck you faggot "@Aloha_Hoesss: Grow up RT @80sbaby4lif
+56/70 neutral        | RT @librarianknight: More queer lady Templars. That's m
+57/70 abusive        | @TweetfrmtheSole it&#8217;s the entire pats bandwagon. 
+58/70 abusive        | @Brice2254 Fuck you, faggot.
+59/70 abusive        | ' If this ugly ass niggah can be with her , I can too .
+60/70 abusive        | You are a jiggaboo...!
+61/70 abusive        | @darthdanaa Yes you do retard.
+62/70 neutral        | @saraelizabethj4 that's what happens when you date a co
+63/70 neutral        | @Cody_smith64 true! I miss yall man, yall are my brothe
+64/70 abusive        | @God_loves_biebs Go pray in a church or something fag, 
+65/70 abusive        | Of course my #faith for #baseball is off this year. BEC
+66/70 neutral        | This week's RFN segment is in the can. I discuss Idaho 
+67/70 abusive        | Fucking redneck queers and their game invites
+68/70 abusive        | @RSBerto Dumb Haitian fake black faggots. Go to Haiti a
+69/70 abusive        | Giving you that trailer park trash. #transformthursday 
+70/70 abusive        | For all we know this nigga a rapist. Y'all hoes dumb &#
+
+=== AFTER PROMPT FIX — label distribution on 70 Davidson hate rows ===
+  abusive         :  61 (87.1%)
+  neutral         :   9 (12.9%)

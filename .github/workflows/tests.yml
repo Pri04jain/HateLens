@@ -1,0 +1,29 @@
+name: Tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    env:
+      GROQ_API_KEY: test_key
+      HATELENS_SKIP_MODEL: "1"   # skip toxic-bert download at import time
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        working-directory: hate-speech-extension/backend
+        run: pip install pytest groq transformers python-dotenv
+
+      - name: Run tests
+        working-directory: hate-speech-extension/backend
+        run: pytest test_decide_label.py -v

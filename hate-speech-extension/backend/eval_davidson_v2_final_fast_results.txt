@@ -1,0 +1,28 @@
+=================================================================
+HateLens Davidson v2 — FINAL split
+Mode: fast (no Groq)
+210 rows, 70 per class
+=================================================================
+
+── 1. Davidson class 0 (hate speech, 70 rows) ──
+   Labeled hate_speech : 24/70 = 34.3%
+   Flagged (any label)  : 64/70 = 91.4%
+   Missed (neutral)     : 6/70
+     abusive         :  40 (57.1%)
+     hate_speech     :  24 (34.3%)
+     neutral         :   6 (8.6%)
+
+── 2. Davidson class 1 (offensive, 70 rows) — cost check ──
+   Wrongly labeled hate_speech: 2/70 = 2.9%
+     abusive         :  56 (80.0%)
+     neutral         :  12 (17.1%)
+     hate_speech     :   2 (2.9%)
+
+── 3. Davidson class 2 (neither, 70 rows) — false positives ──
+   Flagged: 10/70 = 14.3%
+
+── 4. Binary F1 (flagged vs not-flagged) ──
+   TP=122 FP=10 FN=18 TN=60
+   Precision=0.92  Recall=0.87  F1=0.90  Acc=0.87
+
+=================================================================

@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "HateLens — Multilingual Hate Speech Detector",
+  "version": "1.0.0",
+  "description": "Detects and highlights hate speech, abusive, and threatening content on any webpage. Supports multilingual and code-mixed text.",
+
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+
+  "host_permissions": [
+    "http://localhost:5001/*"
+  ],
+
+  "background": {
+    "service_worker": "background.js"
+  },
+
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "HateLens"
+  },
+
+  "content_scripts": []
+}

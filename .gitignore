@@ -1,0 +1,28 @@
+# Environment — NEVER commit API keys
+.env
+.env.*
+txt.env
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+
+# macOS
+.DS_Store
+
+# Eval outputs (results, not scripts)
+eval_davidson_results.txt
+eval_davidson_full_log.txt
+eval_hinglish_prepass_results.txt
+run_eval_davidson.sh
+
+# Node
+node_modules/

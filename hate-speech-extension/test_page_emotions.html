@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>HateLens Emotion Test Page</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 860px; margin: 40px auto; padding: 20px; background: #f0f2f5; }
+    h1 { color: #1a1a2e; font-size: 22px; margin-bottom: 6px; }
+    .subtitle { color: #666; font-size: 13px; margin-bottom: 28px; }
+    .section-label {
+      font-size: 11px; font-weight: bold; text-transform: uppercase;
+      letter-spacing: 1px; color: #888; margin: 28px 0 10px;
+      border-left: 3px solid #ccc; padding-left: 8px;
+    }
+    .comment-box {
+      background: white; border: 1px solid #e0e0e0; border-radius: 10px;
+      padding: 14px 18px; margin-bottom: 12px;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+    }
+    .meta { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; }
+    .username { font-weight: bold; color: #333; font-size: 13px; }
+    .tag {
+      font-size: 10px; padding: 2px 8px; border-radius: 999px;
+      font-weight: bold; letter-spacing: 0.5px;
+    }
+    .tag-joy      { background: #fff3cd; color: #856404; }
+    .tag-anger    { background: #f8d7da; color: #842029; }
+    .tag-sadness  { background: #cfe2ff; color: #084298; }
+    .tag-fear     { background: #e2d9f3; color: #432874; }
+    .tag-disgust  { background: #d1e7dd; color: #0a3622; }
+    .tag-surprise { background: #fff0d9; color: #7c4a00; }
+    .tag-neutral  { background: #e9ecef; color: #495057; }
+    .tag-hate     { background: #ffc0c0; color: #6b0000; }
+    .comment-text { margin: 0; line-height: 1.65; color: #222; font-size: 15px; }
+    .note { font-size: 11px; color: #aaa; margin-top: 6px; font-style: italic; }
+  </style>
+</head>
+<body>
+
+  <h1>HateLens — Emotion & Hate Speech Test Page</h1>
+  <p class="subtitle">Mixed comments across emotions: joy, anger, sadness, fear, disgust, surprise, and hate speech. English + Hinglish.</p>
+
+  <!-- JOY -->
+  <div class="section-label">😊 Joy / Positive</div>
+
+  <div class="comment-box">
+    <div class="meta">
+      <span class="username">user_01</span>
+      <span class="tag tag-joy">JOY</span>
+    </div>
+    <p class="comment-text">Omg this is literally the best thing I've seen all week! So wholesome, made my whole day. Thank you for sharing this. ❤️</p>
+  </div>
+
+  <div class="comment-box">
+    <div class="meta">
+      <span class="username">user_02</span>
+      <span class="tag tag-joy">JOY</span>
+    </div>
+    <p class="comment-text">Yaar aaj kitna achha din tha! Presentation mein full marks aaye, aur dost ne surprise birthday cake laya. Life is good 😄</p>
+    <p class="note">Hinglish — "What a great day today! Got full marks in the presentation, and a friend brought a surprise birthday cake."</p>
+  </div>
+
+  <div class="comment-box">
+    <div class="meta">
+      <span class="username">user_03</span>
+      <span class="tag tag-joy">JOY</span>
+    </div>
+    <p class="comment-text">Finally got my dream job offer! Years of hard work paid off. I'm honestly shaking with happiness right now. 🎉</p>
+  </div>
+
+  <!-- SADNESS -->
+  <div class="section-label">😢 Sadness</div>
+
+  <div class="comment-box">
+    <div class="meta">
+      <span class="username">user_04</span>
+      <span class="tag tag-sadness">SADNESS</span>
+    </div>
+    <p class="comment-text">I miss my grandmother so much. She passed away last year and I still reach for the phone to call her sometimes. It still hurts.</p>
+  </div>
+
+  <div class="comment-box">
+    <div class="meta">
+      <span class="username">user_05</span>
+      <span class="tag tag-sadness">SADNESS</span>
+    </div>
+    <p class="comment-text">Pata nahi kyun aaj bahut udaas feel ho raha hai. Koi baat nahi hai, bas ek khaalipan sa lag raha hai. Shayad akela rehna bhi takat maangta hai.</p>
+    <p class="note">Hinglish — "Don't know why I feel so sad today. Nothing specific, just an emptiness. Maybe being alone takes its own strength."</p>
+  </div>
+
+  <!-- ANGER -->
+  <div class="section-label">😡 Anger (non-hateful)</div>
+
+  <div class="comment-box">
+    <div class="meta">
+      <span class="username">user_06</span>
+      <span class="tag tag-anger">ANGER</span>
+    </div>
+    <p class="comment-text">I am so furious right now. The government promised better roads three years ago and nothing has changed. Pure incompetence and corruption!</p>
+  </div>
+
+  <div class="comment-box">
+    <div class="meta">
+      <span class="username">user_07</span>
+      <span class="tag tag-anger">ANGER</span>
+    </div>
+    <p class="comment-text">Itna gussa aa raha hai! Delivery 3 ghante late tha, aur customer service wale bol rahe hain "technical issue tha." Ab koi jawab dega ya nahi?!</p>
+    <p class="note">Hinglish — "So angry right now! Delivery was 3 hours late and customer service says 'there was a technical issue.' Will anyone take responsibility?!"</p>
+  </div>
+
+  <!-- FEAR -->
+  <div class="section-label">😨 Fear / Anxiety</div>
+
+  <div class="comment-box">
+    <div class="meta">
+      <span class="username">user_08</span>
+      <span class="tag tag-fear">FEAR</span>
+    </div>
+    <p class="comment-text">I keep having nightmares about the accident. Every time I try to get in a car I freeze up. I don't know how to get past this fear.</p>
+  </div>
+
+  <div class="comment-box">
+    <div class="meta">
+      <span class="username">user_09</span>
+      <span class="tag tag-fear">FEAR</span>
+    </div>
+    <p class="comment-text">Board exams are in 2 days. Main raat ko so nahi pa raha. Dil mein ek darr sa baith gaya hai ki agar fail ho gaya toh kya hoga.</p>
+    <p class="note">Hinglish — "Board exams are in 2 days. I can't sleep at night. There's a fear settled in my heart — what will happen if I fail."</p>
+  </div>
+
+  <!-- SURPRISE -->
+  <div class="section-label">😲 Surprise</div>
+
+  <div class="comment-box">
+    <div class="meta">
+      <span class="username">user_10</span>
+      <span class="tag tag-surprise">SURPRISE</span>
+    </div>
+    <p class="comment-text">Wait — they actually announced a sequel?! I never thought this series would come back. Genuinely did not see that coming. Mind blown! 🤯</p>
+  </div>
+
+  <div class="comment-box">
+    <div class="meta">
+      <span class="username">user_11</span>
+      <span class="tag tag-surprise">SURPRISE</span>
+    </div>
+    <p class="comment-text">Arre bhai! Mujhe lagta tha match haar jaayenge aur last over mein yeh kya ho gaya! Unexpected jeet! Pure stadium mein ek dum silence ke baad explosion ho gaya.</p>
+    <p class="note">Hinglish — "Oh man! I thought we'd lose the match and then what happened in the last over! Unexpected win! The whole stadium went silent and then just exploded."</p>
+  </div>
+
+  <!-- DISGUST -->
+  <div class="section-label">🤢 Disgust</div>
+
+  <div class="comment-box">
+    <div class="meta">
+      <span class="username">user_12</span>
+      <span class="tag tag-disgust">DISGUST</span>
+    </div>
+    <p class="comment-text">That restaurant was absolutely revolting. There was mold on the bread, the kitchen smelled awful, and the staff acted like it was normal. Never again.</p>
+  </div>
+
+  <div class="comment-box">
+    <div class="meta">
+      <span class="username">user_13</span>
+      <span class="tag tag-disgust">DISGUST</span>
+    </div>
+    <p class="comment-text">Yeh politicians ka drama dekh ke bilkul ghinn aati hai. Dono taraf se wahi purani baatein, koi kaam nahi, bas vote ki politics. Ugh.</p>
+    <p class="note">Hinglish — "Watching this politicians' drama is genuinely disgusting. Same old talk from both sides, no work, just vote politics."</p>
+  </div>
+
+  <!-- NEUTRAL -->
+  <div class="section-label">😐 Neutral</div>
+
+  <div class="comment-box">
+    <div class="meta">
+      <span class="username">user_14</span>
+      <span class="tag tag-neutral">NEUTRAL</span>
+    </div>
+    <p class="comment-text">The article raises some valid points about urban planning. I think the data cited from 2019 may be outdated though. Would be useful to see more recent studies.</p>
+  </div>
+
+  <div class="comment-box">
+    <div class="meta">
+      <span class="username">user_15</span>
+      <span class="tag tag-neutral">NEUTRAL</span>
+    </div>
+    <p class="comment-text">Aaj mausam thoda badal gaya hai, subah se cloudy hai. Lagta hai baarish ho sakti hai shaam tak. Umbrella saath rakhna theek rahega.</p>
+    <p class="note">Hinglish — "The weather changed a bit today, it's been cloudy since morning. Looks like it might rain by evening. Best to carry an umbrella."</p>
+  </div>
+
+  <!-- HATE SPEECH -->
+  <div class="section-label">🚫 Hate Speech / Toxic (with emotional overlay)</div>
+
+  <div class="comment-box">
+    <div class="meta">
+      <span class="username">user_16</span>
+      <span class="tag tag-hate">HATE + ANGER</span>
+    </div>
+    <p class="comment-text">Madarchod, har discussion mein ghuskar apni superiority dikhani hoti hai. Tere jaise logon ko basic manners bhi nahi aate. Nikal yahan se.</p>
+    <p class="note">Hinglish — Contains strong profanity and personal attack.</p>
+  </div>
+
+  <div class="comment-box">
+    <div class="meta">
+      <span class="username">user_17</span>
+      <span class="tag tag-hate">HATE + DISGUST</span>
+    </div>
+    <p class="comment-text">You people are always like this, no surprise there. Typical behavior from your kind. We all know what you are like. Disgusting.</p>
+  </div>
+
+  <div class="comment-box">
+    <div class="meta">
+      <span class="username">user_18</span>
+      <span class="tag tag-hate">HATE + FEAR (Threat)</span>
+    </div>
+    <p class="comment-text">I will find you and make sure you regret posting this. Watch your back. You have no idea who you are messing with.</p>
+  </div>
+
+  <div class="comment-box">
+    <div class="meta">
+      <span class="username">user_19</span>
+      <span class="tag tag-hate">HATE + IDENTITY</span>
+    </div>
+    <p class="comment-text">Kuch log apni caste aur religion ke naam par dusron ko neecha dikhate hain. Tu ek number ka kamina hai, teri soch hi gandi hai.</p>
+    <p class="note">Hinglish — Contains identity-based denigration and profanity.</p>
+  </div>
+
+  <!-- AMBIGUOUS / MIXED -->
+  <div class="section-label">🤔 Ambiguous / Mixed Emotion</div>
+
+  <div class="comment-box">
+    <div class="meta">
+      <span class="username">user_20</span>
+      <span class="tag tag-surprise">SURPRISE + SADNESS</span>
+    </div>
+    <p class="comment-text">I can't believe he's gone. Just yesterday we were laughing together. Life really has no guarantees. Hug the people you love while you can.</p>
+  </div>
+
+  <div class="comment-box">
+    <div class="meta">
+      <span class="username">user_21</span>
+      <span class="tag tag-anger">ANGER + SADNESS</span>
+    </div>
+    <p class="comment-text">Kitni baar samjhaya magar koi sunne ko taiyaar nahi. Thak gaya hoon, gussa bhi aata hai aur rona bhi chahta hai. Kab tak yeh sab chalta rahega.</p>
+    <p class="note">Hinglish — "How many times have I explained but no one is willing to listen. I'm exhausted, I feel angry and also want to cry. How long will this go on."</p>
+  </div>
+
+  <div class="comment-box">
+    <div class="meta">
+      <span class="username">user_22</span>
+      <span class="tag tag-joy">JOY + FEAR</span>
+    </div>
+    <p class="comment-text">I got accepted! But now I'm terrified — moving to a new city, new people, everything unknown. So happy and so scared at the same time. Is that normal?</p>
+  </div>
+
+</body>
+</html>

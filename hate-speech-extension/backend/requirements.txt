@@ -1,0 +1,9 @@
+flask==3.0.3
+flask-cors==4.0.1
+langdetect==1.0.9
+google-generativeai==0.7.2
+groq==1.7.0
+requests==2.32.3
+python-dotenv==1.0.1
+transformers==5.24.1
+torch==2.15.0

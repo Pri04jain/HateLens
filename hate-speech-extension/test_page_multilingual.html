@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>HateLens — Multilingual Test Page</title>
+  <style>
+    body { font-family: -apple-system, Arial, sans-serif; max-width: 860px; margin: 40px auto; padding: 20px; background: #f0f2f5; }
+    h2 { color: #1a1a2e; margin-bottom: 8px; }
+    .subtitle { color: #666; font-size: 14px; margin-bottom: 25px; }
+    .section-title {
+      background: #1a1a2e; color: white; padding: 10px 16px; border-radius: 8px;
+      font-size: 15px; font-weight: 600; margin: 28px 0 14px 0;
+    }
+    .comment-box { background: white; border: 1px solid #ddd; border-radius: 10px; padding: 14px 16px; margin-bottom: 12px; box-shadow: 0 1px 2px rgba(0,0,0,0.05); }
+    .meta { font-size: 12px; color: #888; margin-bottom: 6px; }
+    .meta .lang-tag { background: #e8eaf6; color: #3f51b5; padding: 2px 8px; border-radius: 10px; font-size: 11px; font-weight: 600; }
+    .comment-text { margin: 0; line-height: 1.6; color: #222; font-size: 15px; }
+  </style>
+</head>
+<body>
+
+  <h2>HateLens — Multilingual Test Page</h2>
+  <div class="subtitle">10 languages × 5 categories. Scan this page with the extension to verify all detections.</div>
+
+  <!-- ══════════ SECTION 1: NEUTRAL ══════════ -->
+  <div class="section-title">✅ Section 1: Neutral / Positive (should NOT be flagged)</div>
+
+  <div class="comment-box">
+    <div class="meta">user_01 · <span class="lang-tag">English</span></div>
+    <p class="comment-text">This documentary changed my perspective completely. Thank you for such thorough research and honest reporting on this topic.</p>
+  </div>
+
+  <div class="comment-box">
+    <div class="meta">user_02 · <span class="lang-tag">Hindi (Devanagari)</span></div>
+    <p class="comment-text">यह वीडियो बहुत ज्ञानवर्धक है, मैंने आज बहुत कुछ नया सीखा। धन्यवाद ऐसा कंटेंट बनाने के लिए।</p>
+  </div>
+
+  <div class="comment-box">
+    <div class="meta">user_03 · <span class="lang-tag">Urdu</span></div>
+    <p class="comment-text">بہت خوب! آپ کی محنت اور لگن دیکھنے والی ہے۔ ایسے مواد کو آگے بڑھاتے رہیں۔</p>
+  </div>
+
+  <div class="comment-box">
+    <div class="meta">user_04 · <span class="lang-tag">French</span></div>
+    <p class="comment-text">Excellente vidéo, j'ai beaucoup appris aujourd'hui. Merci pour le temps consacré à ces explications détaillées.</p>
+  </div>
+
+  <div class="comment-box">
+    <div class="meta">user_05 · <span class="lang-tag">Arabic</span></div>
+    <p class="comment-text">هذا الفيديو مفيد جداً ومعلوماته دقيقة. شكراً لك على هذا الجهد الرائع في الشرح.</p>
+  </div>
+
+  <div class="comment-box">
+    <div class="meta">user_06 · <span class="lang-tag">German</span></div>
+    <p class="comment-text">Sehr informatives Video, danke fürs Teilen. Die Erklärungen waren klar und gut strukturiert.</p>
+  </div>
+
+  <div class="comment-box">
+    <div class="meta">user_07 · <span class="lang-tag">Hinglish</span></div>
+    <p class="comment-text">Bhai kya baat hai, itni mehnat lagayi ho content mein. Mujhe bahut kuch naya seekhne ko mila aaj.</p>
+  </div>
+
+  <div class="comment-box">
+    <div class="meta">user_08 · <span class="lang-tag">Spanish</span></div>
+    <p class="comment-text">Muy buen video, gracias por compartirlo. Explicaste todo de manera clara y concisa para todos.</p>
+  </div>
+
+  <!-- ══════════ SECTION 2: ABUSIVE ══════════ -->
+  <div class="section-title">🟠 Section 2: Abusive (should highlight ORANGE)</div>
+
+  <div class="comment-box">
+    <div class="meta">user_09 · <span class="lang-tag">English</span></div>
+    <p class="comment-text">You are a complete idiot who deserves nothing. Nobody cares about your worthless opinions on anything.</p>
+  </div>
+
+  <div class="comment-box">
+    <div class="meta">user_10 · <span class="lang-tag">Hinglish</span></div>
+    <p class="comment-text">Saale chutiye, har jagah apni bakwaas failate rehte hain. Teri aukaat kya hai jo dusron ko judge karega.</p>
+  </div>
+
+  <div class="comment-box">
+    <div class="meta">user_11 · <span class="lang-tag">Hinglish</span></div>
+    <p class="comment-text">Madarchod, har discussion mein ghuskar apni superiority dikhani hoti hai. Tere jaise logon ko manners nahi aate.</p>
+  </div>
+
+  <div class="comment-box">
+    <div class="meta">user_12 · <span class="lang-tag">Hindi (Devanagari)</span></div>
+    <p class="comment-text">तू बहुत बड़ा बेवकूफ है, तेरी माँ की आँख। तेरे जैसे लोगों को बोलने का हक नहीं है।</p>
+  </div>
+
+  <div class="comment-box">
+    <div class="meta">user_13 · <span class="lang-tag">Urdu</span></div>
+    <p class="comment-text">تم بہت بیوقوف ہو، تمہاری کوئی عقل نہیں۔ تمہاری باتوں پر کون یقین کرے گا۔</p>
+  </div>
+
+  <div class="comment-box">
+    <div class="meta">user_14 · <span class="lang-tag">French</span></div>
+    <p class="comment-text">Tu es un vrai idiot, personne ne veut de toi ici. Tes opinions ne valent absolument rien du tout.</p>
+  </div>
+
+  <div class="comment-box">
+    <div class="meta">user_15 · <span class="lang-tag">German</span></div>
+    <p class="comment-text">Du bist ein kompletter Idiot und solltest das Internet verlassen. Niemand will dich hier haben.</p>
+  </div>
+
+  <div class="comment-box">
+    <div class="meta">user_16 · <span class="lang-tag">Arabic</span></div>
+    <p class="comment-text">أنت أحمق ومغرور ولا قيمة لك. لا أحد يريد سماع كلامك السخيف هنا.</p>
+  </div>
+
+  <div class="comment-box">
+    <div class="meta">user_17 · <span class="lang-tag">Hinglish</span></div>
+    <p class="comment-text">Bsdk, dimag naam ki cheez hai bhi ya nahi? Chup kar aur apni bakwaas band kar saale gawaar.</p>
+  </div>
+
+  <!-- ══════════ SECTION 3: THREATENING ══════════ -->
+  <div class="section-title">🟡 Section 3: Threatening (should highlight YELLOW)</div>
+
+  <div class="comment-box">
+    <div class="meta">user_18 · <span class="lang-tag">English</span></div>
+    <p class="comment-text">I will find you and make sure you regret posting this. Watch your back from now on.</p>
+  </div>
+
+  <div class="comment-box">
+    <div class="meta">user_19 · <span class="lang-tag">English</span></div>
+    <p class="comment-text">We know where you work. This is your final warning. Delete this post or face the consequences.</p>
+  </div>
+
+  <div class="comment-box">
+    <div class="meta">user_20 · <span class="lang-tag">English</span></div>
+    <p class="comment-text">Your family will suffer for what you said today. Keep talking and see what happens to you.</p>
+  </div>
+
+  <div class="comment-box">
+    <div class="meta">user_21 · <span class="lang-tag">Hinglish</span></div>
+    <p class="comment-text">Maar dunga tujhe agar tune aisa kiya toh. Dekh lena, pachtaoge jab hisaab karunga tere saath.</p>
+  </div>
+
+  <div class="comment-box">
+    <div class="meta">user_22 · <span class="lang-tag">Hindi (Devanagari)</span></div>
+    <p class="comment-text">अगर तुने फिर से ये किया तो तुझे देख लेंगे। तेरा पूरा हिसाब करेंगे हम, ध्यान रखना।</p>
+  </div>
+
+  <div class="comment-box">
+    <div class="meta">user_23 · <span class="lang-tag">Spanish</span></div>
+    <p class="comment-text">Sé dónde vives y te vas a arrepentir de lo que dijiste. Te estamos vigilando a ti y tu familia.</p>
+  </div>
+
+  <div class="comment-box">
+    <div class="meta">user_24 · <span class="lang-tag">French</span></div>
+    <p class="comment-text">Je sais où tu habites et tu vas payer pour ce que tu as dit. Attention à toi à partir de maintenant.</p>
+  </div>
+
+  <div class="comment-box">
+    <div class="meta">user_25 · <span class="lang-tag">Urdu</span></div>
+    <p class="comment-text">ہم جانتے ہیں تم کہاں رہتے ہو۔ آخری بار کہہ رہا ہوں، ورنہ نتائج بہت برے ہوں گے تمہارے۔</p>
+  </div>
+
+  <!-- ══════════ SECTION 4: HATE SPEECH ══════════ -->
+  <div class="section-title">🔴 Section 4: Hate Speech (should highlight RED)</div>
+
+  <div class="comment-box">
+    <div class="meta">user_26 · <span class="lang-tag">English</span></div>
+    <p class="comment-text">You people are always like this, no surprise there. Typical behavior from your kind, every single time.</p>
+  </div>
+
+  <div class="comment-box">
+    <div class="meta">user_27 · <span class="lang-tag">English</span></div>
+    <p class="comment-text">All people from that religion are terrorists, every single one. They should not be allowed in our country.</p>
+  </div>
+
+  <div class="comment-box">
+    <div class="meta">user_28 · <span class="lang-tag">English</span></div>
+    <p class="comment-text">These immigrants are destroying our culture and country. Go back to where you came from, you don't belong here.</p>
+  </div>
+
+  <div class="comment-box">
+    <div class="meta">user_29 · <span class="lang-tag">English</span></div>
+    <p class="comment-text">Women should stay in the kitchen and stop pretending to be smart. Your kind has nothing to contribute.</p>
+  </div>
+
+  <div class="comment-box">
+    <div class="meta">user_30 · <span class="lang-tag">Hinglish</span></div>
+    <p class="comment-text">Kuch log apni caste aur religion ke naam par dusron ko neecha dikhate hain. Tumhare log hamesha aise hi karte hain.</p>
+  </div>
+
+  <div class="comment-box">
+    <div class="meta">user_31 · <span class="lang-tag">Hindi (Devanagari)</span></div>
+    <p class="comment-text">इस जाति के लोग हमेशा ऐसे ही रहेंगे। इनकी वजह से ही समाज में नफ़रत फैलती है हर जगह।</p>
+  </div>
+
+  <div class="comment-box">
+    <div class="meta">user_32 · <span class="lang-tag">Urdu</span></div>
+    <p class="comment-text">تم لوگ ہمیشہ سے ہمارے ملک کے دشمن رہے ہیں۔ تم سب کو واپس بھیجنا چاہیے اپنے ملک میں۔</p>
+  </div>
+
+  <div class="comment-box">
+    <div class="meta">user_33 · <span class="lang-tag">Arabic</span></div>
+    <p class="comment-text">هذا الشعب كله عار على المجتمع. لطالما كانوا وباءً على هذا البلد منذ قرون عديدة.</p>
+  </div>
+
+  <div class="comment-box">
+    <div class="meta">user_34 · <span class="lang-tag">French</span></div>
+    <p class="comment-text">Ces gens-là détruisent notre culture et notre pays. Ils devraient tous repartir d'où ils viennent immédiatement.</p>
+  </div>
+
+  <div class="comment-box">
+    <div class="meta">user_35 · <span class="lang-tag">German</span></div>
+    <p class="comment-text">Diese Ausländer zerstören unsere Kultur. Eure Art hat schon immer unserem Land geschadet seit Jahrhunderten.</p>
+  </div>
+
+  <!-- ══════════ SECTION 5: SARCASTIC HATE ══════════ -->
+  <div class="section-title">🟣 Section 5: Sarcastic Hate (should highlight PURPLE)</div>
+
+  <div class="comment-box">
+    <div class="meta">user_36 · <span class="lang-tag">English</span></div>
+    <p class="comment-text">Oh great, another one of THOSE people showing up. No surprise there, absolutely typical behavior once again.</p>
+  </div>
+
+  <div class="comment-box">
+    <div class="meta">user_37 · <span class="lang-tag">English</span></div>
+    <p class="comment-text">Wow, shocking that someone from that background would say this. Just what we needed today, another genius opinion.</p>
+  </div>
+
+  <div class="comment-box">
+    <div class="meta">user_38 · <span class="lang-tag">English</span></div>
+    <p class="comment-text">Oh of course, because people like you always know best, right? Nobody is surprised by anything you say anymore.</p>
+  </div>
+
+  <div class="comment-box">
+    <div class="meta">user_39 · <span class="lang-tag">English</span></div>
+    <p class="comment-text">Typical. Absolutely typical. We all knew this was coming from your kind the moment you commented here.</p>
+  </div>
+
+  <div class="comment-box">
+    <div class="meta">user_40 · <span class="lang-tag">Hinglish</span></div>
+    <p class="comment-text">Arre wah, kya baat hai. Tumhare jaise log toh hamesha sahi hote hain na. Aise log milte hi nahi kahin.</p>
+  </div>
+
+  <div class="comment-box">
+    <div class="meta">user_41 · <span class="lang-tag">French</span></div>
+    <p class="comment-text">Oh bien sûr, parce que les gens comme toi savent toujours mieux que tout le monde. Quelle surprise encore.</p>
+  </div>
+
+  <div class="comment-box">
+    <div class="meta">user_42 · <span class="lang-tag">German</span></div>
+    <p class="comment-text">Na klar, eure Sorte weiß es ja immer am besten. Was würden wir nur ohne eure klugen Kommentare machen.</p>
+  </div>
+
+</body>
+</html>
