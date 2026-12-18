@@ -18,10 +18,14 @@ build/
 # macOS
 .DS_Store
 
-# Eval outputs (results, not scripts)
+# Eval outputs — results and logs, not source code
 eval_davidson_results.txt
 eval_davidson_full_log.txt
 eval_hinglish_prepass_results.txt
+eval_davidson_v2_*.txt
+eval_test_strict_log.txt
+hate_rows_after_fix.txt
+layer_audit.txt
 run_eval_davidson.sh
 
 # Node
