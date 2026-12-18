@@ -1,6 +1,6 @@
 # HateLens — Hate Speech Detection for Hinglish and English
 
-![Tests](https://github.com/Pri04jain/hatelens-extension/actions/workflows/tests.yml/badge.svg)
+![Tests](https://github.com/Pri04jain/HateLens/actions/workflows/tests.yml/badge.svg)
 
 I spend a lot of time reading comments on YouTube and Reddit, and I kept noticing that existing moderation tools miss a huge chunk of what's actually being said — anything written in Hinglish. Hinglish is Roman-script Hindi mixed with English, and it's how a massive amount of online conversation in India actually happens. Tools like Google's Perspective API work well for English but fall apart the moment someone switches between Hindi and English mid-sentence, which is constant in Indian social media.
 
@@ -203,4 +203,4 @@ The free Groq tier gives 100 requests/day. A 50-item page scan uses 2–3 batche
 
 ---
 
-**GitHub:** https://github.com/Pri04jain/hatelens-extension
+**GitHub:** https://github.com/Pri04jain/HateLens
